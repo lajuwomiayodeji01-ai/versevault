@@ -1,6 +1,6 @@
 "use server"
 import React from 'react'
-import NewPostForm from './post'
+import NewPostForm from '../new-post/post'
 import { auth } from '@/auth'
 import { redirect } from 'next/navigation'
 
